@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Namma Kudla - Your guide to exploring Mangalore and coastal Karnataka. Discover hidden beaches, local cuisine, heritage sites, and travel experiences.">
+  <meta name="keywords" content="Mangalore, Kudla, travel, blog, Karnataka, beaches, food, heritage">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nammakudla.com/">
+  <meta property="og:title" content="Namma Kudla - Travel Blog">
+  <meta property="og:description" content="Discover the hidden gems of Mangalore and coastal Karnataka">
+  <meta property="og:image" content="https://nammakudla.com/assets/images/og-image.jpg">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://nammakudla.com/">
+  <meta property="twitter:title" content="Namma Kudla - Travel Blog">
+  <meta property="twitter:description" content="Discover the hidden gems of Mangalore and coastal Karnataka">
+  <meta property="twitter:image" content="https://nammakudla.com/assets/images/og-image.jpg">
+  
+  <title>Namma Kudla - Discover Mangalore & Coastal Karnataka</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <!-- Header -->
+  <header class="header" role="banner">
+    <div class="container">
+      <div class="header-content">
+        <a href="index.html" class="logo">Namma Kudla</a>
+        <nav class="nav" role="navigation" aria-label="Main navigation">
+          <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+          </button>
+          <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="submit-story.html">Share Your Story</a></li>
+            <li id="dashboard-link" style="display: none;"><a href="dashboard.html">Dashboard</a></li>
+            <li id="create-post-btn" style="display: none;"><a href="create-post.html">Create Post</a></li>
+            <li id="login-btn"><a href="#" onclick="event.preventDefault(); document.getElementById('login-modal').style.display='flex';">Login</a></li>
+            <li id="logout-btn" style="display: none;"><a href="#" onclick="event.preventDefault(); App.logout();">Logout</a></li>
+            <li id="user-info" style="display: none;"></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Login Modal -->
+  <div id="login-modal" class="modal" style="display: none;" aria-hidden="true" role="dialog" aria-labelledby="login-modal-title">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close modal">&times;</button>
+      <h2 id="login-modal-title">Login</h2>
+      <form id="login-form">
+        <div class="form-group">
+          <label for="username" class="form-label">Username</label>
+          <input type="text" id="username" name="username" class="form-input" required>
+        </div>
+        <div class="form-group">
+          <label for="role" class="form-label">Role</label>
+          <select id="role" name="role" class="form-select" required>
+            <option value="visitor">Visitor</option>
+            <option value="blogger">Blogger</option>
+            <option value="guide">Guide</option>
+            <option value="admin">Admin</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary">Login</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" role="banner">
+    <div class="container">
+      <h1>Welcome to Namma Kudla</h1>
+      <p>Your ultimate guide to exploring Mangalore and the beautiful coastal region of Karnataka. Discover hidden beaches, savor local cuisine, explore heritage sites, and create unforgettable travel memories.</p>
+      <div class="cta-buttons">
+        <a href="blog.html" class="btn btn-outline">Read Latest Posts</a>
+        <a href="#newsletter" class="btn btn-outline">Subscribe</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Posts Carousel -->
+  <section class="section">
+    <div class="container">
+      <h2 class="text-center">Featured Posts</h2>
+      <div class="carousel">
+        <div class="carousel-container">
+          <!-- Carousel items will be loaded dynamically -->
+        </div>
+        <button class="carousel-nav prev" aria-label="Previous slide">‹</button>
+        <button class="carousel-nav next" aria-label="Next slide">›</button>
+        <div class="carousel-dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recent Posts -->
+  <section class="section">
+    <div class="container">
+      <h2 class="text-center">Recent Posts</h2>
+      <div class="grid grid-3" id="recent-posts">
+        <!-- Posts will be loaded dynamically -->
+      </div>
+      <div class="text-center mt-3">
+        <a href="blog.html" class="btn btn-primary">View All Posts</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Destinations -->
+  <section class="section" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <h2 class="text-center">Popular Destinations</h2>
+      <div class="grid grid-3" id="popular-destinations">
+        <!-- Destinations will be loaded dynamically -->
+      </div>
+      <div class="text-center mt-3">
+        <a href="destinations.html" class="btn btn-primary">Explore All Destinations</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Categories -->
+  <section class="section">
+    <div class="container">
+      <h2 class="text-center">Explore by Category</h2>
+      <div class="text-center" id="popular-categories">
+        <!-- Categories will be loaded dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="section" id="newsletter" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="newsletter">
+        <h2>Subscribe to Our Newsletter</h2>
+        <p>Get the latest travel guides, tips, and stories delivered to your inbox.</p>
+        <form id="newsletter-form" class="newsletter-form">
+          <input type="email" placeholder="Enter your email" class="form-input" required aria-label="Email address">
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Namma Kudla</h3>
+          <p>Your trusted guide to exploring Mangalore and coastal Karnataka. Discover hidden gems, local experiences, and travel stories.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="blog.html">Blog</a>
+          <a href="destinations.html">Destinations</a>
+          <a href="guides.html">Guides</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-section">
+          <h3>Categories</h3>
+          <a href="blog.html?category=Beaches">Beaches</a>
+          <a href="blog.html?category=Food">Food</a>
+          <a href="blog.html?category=Heritage">Heritage</a>
+          <a href="blog.html?category=Nature">Nature</a>
+        </div>
+        <div class="footer-section">
+          <h3>Connect</h3>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook">f</a>
+            <a href="#" class="social-link" aria-label="Twitter">t</a>
+            <a href="#" class="social-link" aria-label="Instagram">i</a>
+            <a href="#" class="social-link" aria-label="YouTube">y</a>
+          </div>
+          <p style="margin-top: var(--spacing-sm);">Email: info@nammakudla.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Namma Kudla. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
+

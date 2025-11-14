@@ -1,0 +1,306 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Exploring the Hidden Beaches of Mangalore",
+      "slug": "exploring-hidden-beaches-mangalore",
+      "author": {
+        "id": 1,
+        "name": "Priya Sharma",
+        "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop&auto=format"
+      },
+      "date": "2024-01-15",
+      "readTime": "8 min",
+      "category": "Beaches",
+      "tags": ["beaches", "mangalore", "coastal", "nature"],
+      "image": "https://images.unsplash.com/photo-1507525421304-6f9d175d08ef?w=800&h=600&fit=crop&auto=format",
+      "summary": "Discover the serene and less-crowded beaches that make Mangalore a coastal paradise.",
+      "content": "<p>Mangalore, also known as Kudla, is blessed with pristine beaches that offer tranquility away from the tourist crowds. In this guide, I'll take you through some of the hidden gems along the coastline.</p><h2>Panambur Beach</h2><p>Starting with Panambur Beach, this is one of the most accessible beaches with clean sands and clear waters. The beach is well-maintained and perfect for families.</p><h2>Surathkal Beach</h2><p>For those seeking solitude, Surathkal Beach offers a peaceful retreat. The lighthouse nearby provides stunning views of the Arabian Sea.</p><h2>Malpe Beach</h2><p>Just a short drive from Udupi, Malpe Beach is famous for its golden sands and water sports. Don't miss the St. Mary's Island nearby!</p><p>Each beach has its unique charm, and the best time to visit is during the winter months (November to February) when the weather is pleasant.</p>",
+      "youtubeVideo": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "location": {
+        "name": "Mangalore",
+        "lat": 12.9141,
+        "lng": 74.8560
+      },
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "A Food Lover's Guide to Mangalorean Cuisine",
+      "slug": "food-lovers-guide-mangalorean-cuisine",
+      "author": {
+        "id": 2,
+        "name": "Rajesh Kumar",
+        "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&auto=format"
+      },
+      "date": "2024-01-10",
+      "readTime": "12 min",
+      "category": "Food",
+      "tags": ["food", "cuisine", "mangalore", "restaurants"],
+      "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&h=600&fit=crop&auto=format",
+      "summary": "From spicy fish curries to sweet neer dosas, explore the rich culinary heritage of Mangalore.",
+      "content": "<p>Mangalorean cuisine is a delightful blend of coastal flavors, influenced by various communities that call this region home. Let me share my favorite dishes and where to find them.</p><h2>Must-Try Dishes</h2><p><strong>Kane Rava Fry:</strong> A crispy fried fish that's a local favorite. Best enjoyed with rice and curry.</p><p><strong>Neer Dosa:</strong> These soft, lacy rice crepes are perfect for breakfast or as an accompaniment to spicy curries.</p><p><strong>Goli Baje:</strong> Deep-fried savory balls that are perfect as a snack with a cup of chai.</p><h2>Best Restaurants</h2><p>From street food stalls to fine dining, Mangalore offers something for every palate. The local markets are a treasure trove of authentic flavors.</p>",
+      "youtubeVideo": null,
+      "location": {
+        "name": "Mangalore",
+        "lat": 12.9141,
+        "lng": 74.8560
+      },
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Temples and Heritage Sites of Coastal Karnataka",
+      "slug": "temples-heritage-sites-coastal-karnataka",
+      "author": {
+        "id": 3,
+        "name": "Anita Desai",
+        "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&auto=format"
+      },
+      "date": "2024-01-05",
+      "readTime": "10 min",
+      "category": "Heritage",
+      "tags": ["temples", "heritage", "culture", "history"],
+      "image": "https://images.unsplash.com/photo-1580327332889-4e0a46b0a0c0?w=800&h=600&fit=crop&auto=format",
+      "summary": "Discover the ancient temples and architectural marvels that showcase the rich cultural heritage of the region.",
+      "content": "<p>The coastal region of Karnataka is home to numerous temples and heritage sites that reflect centuries of history and devotion.</p><h2>Kadri Manjunatha Temple</h2><p>This ancient temple dedicated to Lord Shiva is one of the oldest in Mangalore, dating back to the 10th century. The architecture is a beautiful blend of styles.</p><h2>Udupi Sri Krishna Temple</h2><p>One of the most famous temples in the region, this temple is known for its unique idol of Lord Krishna and the annual Paryaya festival.</p><h2>St. Aloysius Chapel</h2><p>This stunning chapel features beautiful frescoes painted by Italian artist Antonio Moscheni, depicting scenes from the Bible.</p>",
+      "youtubeVideo": null,
+      "location": {
+        "name": "Mangalore",
+        "lat": 12.9141,
+        "lng": 74.8560
+      },
+      "featured": false
+    },
+    {
+      "id": 4,
+      "title": "Monsoon Magic: Waterfalls Near Mangalore",
+      "slug": "monsoon-magic-waterfalls-near-mangalore",
+      "author": {
+        "id": 1,
+        "name": "Priya Sharma",
+        "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop&auto=format"
+      },
+      "date": "2023-12-20",
+      "readTime": "7 min",
+      "category": "Nature",
+      "tags": ["waterfalls", "monsoon", "nature", "adventure"],
+      "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=600&fit=crop&auto=format",
+      "summary": "Experience the breathtaking beauty of waterfalls that come alive during the monsoon season.",
+      "content": "<p>The monsoon season transforms the landscape around Mangalore, creating spectacular waterfalls that are a must-visit for nature lovers.</p><h2>Best Time to Visit</h2><p>July to September is the ideal time when the waterfalls are at their peak, fed by the heavy monsoon rains.</p><h2>Top Waterfalls</h2><p>From easily accessible falls to hidden gems requiring a trek, there's something for every adventure level.</p>",
+      "youtubeVideo": null,
+      "location": {
+        "name": "Mangalore",
+        "lat": 12.9141,
+        "lng": 74.8560
+      },
+      "featured": false
+    }
+  ],
+  "guides": [
+    {
+      "id": 1,
+      "name": "Priya Sharma",
+      "role": "Travel Blogger",
+      "bio": "Passionate traveler and writer exploring the hidden gems of coastal Karnataka. Love sharing authentic local experiences.",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&h=300&fit=crop&auto=format",
+      "expertise": ["Beaches", "Food", "Local Culture"],
+      "languages": ["English", "Hindi", "Kannada", "Tulu"],
+      "email": "priya@nammakudla.com",
+      "posts": [1, 4],
+      "rating": 4.8,
+      "reviews": [
+        {
+          "id": 1,
+          "author": "Ravi Menon",
+          "rating": 5,
+          "comment": "Priya's recommendations helped us discover amazing local spots we would have missed otherwise!",
+          "date": "2024-01-12"
+        },
+        {
+          "id": 2,
+          "author": "Sneha Patel",
+          "rating": 4,
+          "comment": "Great insights into the local culture and food scene.",
+          "date": "2024-01-08"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Rajesh Kumar",
+      "role": "Food Expert",
+      "bio": "Food enthusiast and culinary guide specializing in Mangalorean and South Indian cuisine. Knows all the best local eateries.",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&auto=format",
+      "expertise": ["Food", "Restaurants", "Street Food"],
+      "languages": ["English", "Hindi", "Kannada", "Tulu"],
+      "email": "rajesh@nammakudla.com",
+      "posts": [2],
+      "rating": 4.9,
+      "reviews": [
+        {
+          "id": 3,
+          "author": "Amit Shah",
+          "rating": 5,
+          "comment": "Rajesh knows every hidden food gem in Mangalore. His food tour was incredible!",
+          "date": "2024-01-14"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Anita Desai",
+      "role": "Heritage Guide",
+      "bio": "History buff and certified guide with deep knowledge of Karnataka's cultural heritage and architectural marvels.",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&h=300&fit=crop&auto=format",
+      "expertise": ["Heritage", "Temples", "History", "Architecture"],
+      "languages": ["English", "Kannada", "Hindi"],
+      "email": "anita@nammakudla.com",
+      "posts": [3],
+      "rating": 4.7,
+      "reviews": []
+    }
+  ],
+  "destinations": [
+    {
+      "id": 1,
+      "name": "Mangalore",
+      "slug": "mangalore",
+      "description": "The port city of Mangalore, also known as Kudla, is a vibrant coastal city in Karnataka. Known for its beautiful beaches, rich culture, and delicious cuisine.",
+      "images": [
+        "https://images.unsplash.com/photo-1507525421304-6f9d175d08ef?w=800&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1580327332889-4e0a46b0a0c0?w=800&h=600&fit=crop&auto=format"
+      ],
+      "bestTimeToVisit": "November to February",
+      "localTips": [
+        "Try the local fish curry with neer dosa",
+        "Visit beaches early morning for the best experience",
+        "Learn a few words in Tulu to connect with locals",
+        "Carry cash as many local shops don't accept cards"
+      ],
+      "mustSee": [
+        {
+          "name": "Panambur Beach",
+          "description": "Popular beach with clean sands",
+          "lat": 12.9569,
+          "lng": 74.7894
+        },
+        {
+          "name": "Kadri Manjunatha Temple",
+          "description": "Ancient temple with beautiful architecture",
+          "lat": 12.8692,
+          "lng": 74.8436
+        },
+        {
+          "name": "St. Aloysius Chapel",
+          "description": "Famous for its stunning frescoes",
+          "lat": 12.8692,
+          "lng": 74.8436
+        }
+      ],
+      "location": {
+        "lat": 12.9141,
+        "lng": 74.8560
+      },
+      "relatedPosts": [1, 2, 3]
+    },
+    {
+      "id": 2,
+      "name": "Udupi",
+      "slug": "udupi",
+      "description": "Famous for its Krishna temple and delicious vegetarian cuisine, Udupi is a spiritual and cultural hub.",
+      "images": [
+        "https://images.unsplash.com/photo-1580327332889-4e0a46b0a0c0?w=800&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&h=600&fit=crop&auto=format"
+      ],
+      "bestTimeToVisit": "October to March",
+      "localTips": [
+        "Don't miss the famous Udupi dosa",
+        "Visit during the Paryaya festival for a unique experience",
+        "Respect temple traditions and dress codes"
+      ],
+      "mustSee": [
+        {
+          "name": "Udupi Sri Krishna Temple",
+          "description": "One of the most famous temples in Karnataka",
+          "lat": 13.3389,
+          "lng": 74.7451
+        },
+        {
+          "name": "Malpe Beach",
+          "description": "Beautiful beach with golden sands",
+          "lat": 13.3500,
+          "lng": 74.7167
+        }
+      ],
+      "location": {
+        "lat": 13.3389,
+        "lng": 74.7451
+      },
+      "relatedPosts": [1]
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "postId": 1,
+      "author": "Ravi Menon",
+      "email": "ravi@example.com",
+      "comment": "Great article! I visited Panambur Beach last month and it was exactly as described. The sunset views are spectacular!",
+      "date": "2024-01-16",
+      "approved": true
+    },
+    {
+      "id": 2,
+      "postId": 1,
+      "author": "Sneha Patel",
+      "email": "sneha@example.com",
+      "comment": "Thanks for the tips! Planning to visit Surathkal Beach this weekend.",
+      "date": "2024-01-17",
+      "approved": true
+    },
+    {
+      "id": 3,
+      "postId": 2,
+      "author": "Amit Shah",
+      "email": "amit@example.com",
+      "comment": "The food recommendations are spot on! Tried Kane Rava Fry and it was amazing.",
+      "date": "2024-01-11",
+      "approved": true
+    },
+    {
+      "id": 4,
+      "postId": 2,
+      "author": "Guest User",
+      "email": "",
+      "comment": "Can you recommend vegetarian options?",
+      "date": "2024-01-12",
+      "approved": false
+    }
+  ],
+  "categories": [
+    "Beaches",
+    "Food",
+    "Heritage",
+    "Nature",
+    "Adventure",
+    "Culture",
+    "Shopping",
+    "Nightlife"
+  ],
+  "travelStories": [
+    {
+      "id": 1,
+      "title": "My First Monsoon in Mangalore",
+      "author": "Guest Traveler",
+      "email": "guest@example.com",
+      "content": "I visited Mangalore during the monsoon season and was amazed by the lush greenery and the power of the Arabian Sea. The experience was unforgettable!",
+      "images": ["https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=600&fit=crop&auto=format"],
+      "destination": "Mangalore",
+      "date": "2024-01-18",
+      "status": "pending"
+    }
+  ]
+}
+
